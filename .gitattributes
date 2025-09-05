@@ -1,3 +1,5 @@
+src/yolov3.weights filter=lfs diff=lfs merge=lfs -text
+ImageViewer/.qtcreator/Python_3_12_1venv/Lib/site-packages/PySide6/Qt6WebEngineCore.dll filter=lfs diff=lfs merge=lfs -text
 *.txt filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
