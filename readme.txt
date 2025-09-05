@@ -1,6 +1,6 @@
 Capstone Assignment: YOAT readme
 19/09/2024
-by: GNSNOA001 (Noah Gonsenhauser), BLGCHR003 (Christopher Blignaut), KMXMIN010 (Min Kim)
+by: Noah Gonsenhauser, Christopher Blignaut, Min Kim
 
 
 Usage: 
